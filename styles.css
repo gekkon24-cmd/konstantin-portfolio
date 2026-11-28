@@ -4,9 +4,9 @@
 .project-card>*{min-width:0}.brackets{width:36px;white-space:nowrap;font-size:20px;letter-spacing:-2px}.tool-mark{font-family:Arial,sans-serif}@media(max-width:360px){.visual-header{flex-wrap:wrap}.project-card{grid-template-columns:minmax(0,1fr)}.project-copy{padding-inline:20px}.flow-node{width:73px}.flow-connector{width:10px}}
 
 /* Three planned cases; intentionally no links, buttons or hover affordances. */
-.project-placeholders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.planned-project{min-width:0;padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.project-placeholders{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.planned-project{min-width:0;min-height:480px;padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
 .planned-project h3{font-size:32px;letter-spacing:-.04em;margin:30px 0 18px;line-height:1.25}
-.planned-project p{font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.85;color:var(--muted)}
+.planned-project p{max-width:600px;font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.85;color:var(--muted)}
 @media(max-width:850px){.project-placeholders{gap:16px}.planned-project{padding:24px 20px}.planned-project h3{font-size:28px}}
-@media(max-width:650px){.project-placeholders{grid-template-columns:minmax(0,1fr);gap:18px}.planned-project{padding:27px 24px}.planned-project h3{font-size:30px;margin-top:25px}}
+@media(max-width:650px){.project-placeholders{grid-template-columns:minmax(0,1fr);gap:18px}.planned-project{min-height:512px;padding:27px 24px}.planned-project h3{font-size:30px;margin-top:25px}}
