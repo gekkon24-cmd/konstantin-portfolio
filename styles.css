@@ -3,10 +3,25 @@
 /* Keep the narrowest layout inside the card and the code symbol on one line. */
 .project-card>*{min-width:0}.brackets{width:36px;white-space:nowrap;font-size:20px;letter-spacing:-2px}.tool-mark{font-family:Arial,sans-serif}@media(max-width:360px){.visual-header{flex-wrap:wrap}.project-card{grid-template-columns:minmax(0,1fr)}.project-copy{padding-inline:20px}.flow-node{width:73px}.flow-connector{width:10px}}
 
-/* Three planned cases; intentionally no links, buttons or hover affordances. */
-.project-placeholders{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
-.planned-project{min-width:0;min-height:480px;padding:30px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
-.planned-project h3{font-size:32px;letter-spacing:-.04em;margin:30px 0 18px;line-height:1.25}
-.planned-project p{max-width:600px;font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.85;color:var(--muted)}
-@media(max-width:850px){.project-placeholders{gap:16px}.planned-project{padding:24px 20px}.planned-project h3{font-size:28px}}
-@media(max-width:650px){.project-placeholders{grid-template-columns:minmax(0,1fr);gap:18px}.planned-project{min-height:512px;padding:27px 24px}.planned-project h3{font-size:30px;margin-top:25px}}
+/* Educational concepts: real content, explicitly empty screenshot slots. */
+.concept-list{display:grid;gap:32px;padding-bottom:85px}
+.concept-case{min-width:0;padding:34px;border:1px solid var(--line);border-radius:12px;background:var(--panel);scroll-margin-top:28px}
+.concept-heading h3{max-width:1000px;font-size:32px;line-height:1.35;letter-spacing:-.04em;margin-top:19px}
+.concept-screens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.concept-screen{min-width:0;margin:0}
+.screen-placeholder{height:126px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:16px;border:1px dashed #555c45;border-radius:7px;background:#191e15;text-align:center;color:var(--muted);font-family:"Segoe UI",Arial,sans-serif;font-size:13px;line-height:1.5}
+.screen-placeholder .image-symbol{margin:0;width:32px;height:27px;flex-shrink:0}
+.screen-placeholder .image-symbol:before{width:5px;height:5px;top:5px;right:6px}
+.screen-placeholder .image-symbol:after{top:16px;left:3px;width:21px;height:21px}
+.concept-screen figcaption{font-size:14px;line-height:1.6;margin-top:10px;color:var(--text)}
+.concept-description{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:27px;padding-top:25px;border-top:1px solid var(--line)}
+.concept-description section{min-width:0}
+.concept-description h4{font-size:17px;line-height:1.5;font-weight:550;color:var(--gold-light);margin-bottom:12px;letter-spacing:-.02em}
+.concept-description p{font-family:"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.8;color:var(--muted)}
+.concept-description .concept-note{font-size:14px;line-height:1.7;color:var(--gold-light);margin-top:14px}
+.concept-stack{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;border-top:1px solid var(--line);margin-top:27px;padding-top:22px}
+.concept-stack>p{font-size:12px;color:var(--muted)}
+.concept-stack ul{display:flex;flex-wrap:wrap;gap:8px}
+.concept-stack li{font-family:"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.5;color:var(--gold-light);padding:5px 10px;border:1px solid #58503a;border-radius:5px;background:#d8b76c05}
+@media(max-width:1000px){.concept-case{padding:28px}.concept-description{grid-template-columns:1fr;gap:22px}.concept-description section+section{border-top:1px solid var(--line);padding-top:20px}.concept-heading h3{font-size:29px}.concept-screens{gap:15px}}
+@media(max-width:650px){.concept-list{gap:24px;padding-bottom:49px}.concept-case{padding:25px 21px}.concept-heading h3{font-size:25px;line-height:1.4;letter-spacing:-.035em}.concept-screens{grid-template-columns:minmax(0,1fr);gap:19px;margin-top:24px}.screen-placeholder{height:100px;gap:10px}.concept-screen figcaption{margin-top:8px}.concept-description{margin-top:23px;padding-top:22px}.concept-description h4{font-size:17px;margin-bottom:10px}.concept-stack{align-items:start;flex-direction:column;gap:12px;margin-top:23px;padding-top:20px}}

@@ -29,38 +29,51 @@
   <div class="hero-bottom"><span>Сначала разобраться. Затем автоматизировать.</span><span class="hero-rule" aria-hidden="true"></span><a href="#about">Больше обо мне</a></div>
 </section>
 <section class="projects section wrap" id="cases" aria-labelledby="projects-title">
-  <div class="section-heading"><div><p class="eyebrow">Избранные проекты</p><h2 id="projects-title">Практика, за которой <br>видна логика.</h2></div><p class="section-intro">Здесь будут появляться разобранные задачи, рабочие сценарии и результаты их проверки.</p></div>
-  <!-- КЕЙСЫ: запланированные заглушки. Подробный шаблон ниже относится к кейсу 01. -->
-  <div class="project-placeholders">
-    <article class="planned-project" aria-labelledby="planned-case-1">
-      <span class="status">Запланировано</span>
-      <h3 id="planned-case-1">Кейс 01</h3>
-      <p>Описание, результат и скриншоты добавлю после сборки и проверки сценария</p>
+  <div class="section-heading"><div><p class="eyebrow">Избранные проекты</p><h2 id="projects-title">Практика, за которой <br>видна логика.</h2></div><p class="section-intro">Три концепции учебных кейсов. Сценарии ещё не собраны, ожидаемые эффекты предстоит проверить.</p></div>
+  <!-- КОНЦЕПЦИИ: статусы, ожидаемые эффекты и планируемые инструменты не означают готового внедрения. -->
+  <div class="concept-list">
+    <article class="concept-case" id="case-1" aria-labelledby="case-1-title">
+      <header class="concept-heading"><span class="status">Концепция учебного кейса</span><h3 id="case-1-title">Универсальный чат-бот с базой знаний — помощник менеджера</h3></header>
+      <div class="concept-screens" aria-label="Места для будущих скриншотов">
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Сценарий чат-бота</figcaption></figure>
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Диалог с гостем</figcaption></figure>
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Передача обращения менеджеру</figcaption></figure>
+      </div>
+      <div class="concept-description">
+        <section aria-labelledby="case-1-problem"><h4 id="case-1-problem">Проблема</h4><p>Менеджер ресторана часто занят и не всегда может быстро ответить гостю. Пока гость ждёт, его интерес может остыть, а сообщение — потеряться.</p></section>
+        <section aria-labelledby="case-1-solution"><h4 id="case-1-solution">Решение</h4><p>Концепция чат-бота с базой знаний для быстрых ответов на типовые вопросы. Если вопрос требует участия менеджера, бот передаёт ему историю диалога и сообщает гостю, что с ним свяжутся.</p></section>
+        <section aria-labelledby="case-1-effect"><h4 id="case-1-effect">Ожидаемый эффект</h4><p>Гость быстрее получает ответ, а менеджер видит обращения, которым нужно его личное участие.</p><p class="concept-note">Ожидаемый эффект пока не проверен: сценарий ещё не собран.</p></section>
+      </div>
+      <footer class="concept-stack"><p>Планируемые инструменты</p><ul aria-label="Планируемые инструменты"><li>n8n</li><li>База знаний</li><li>Telegram</li><li>MAX</li><li>Форма на сайте</li></ul></footer>
     </article>
-    <article class="planned-project" aria-labelledby="planned-case-2">
-      <span class="status">Запланировано</span>
-      <h3 id="planned-case-2">Кейс 02</h3>
-      <p>Описание, результат и скриншоты добавлю после сборки и проверки сценария</p>
+    <article class="concept-case" id="case-2" aria-labelledby="case-2-title">
+      <header class="concept-heading"><span class="status">Концепция учебного кейса</span><h3 id="case-2-title">Автоматизация ежедневной и еженедельной отчётности</h3></header>
+      <div class="concept-screens" aria-label="Места для будущих скриншотов">
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Исходная выгрузка</figcaption></figure>
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Сценарий обработки данных</figcaption></figure>
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Итоговая таблица</figcaption></figure>
+      </div>
+      <div class="concept-description">
+        <section aria-labelledby="case-2-problem"><h4 id="case-2-problem">Проблема</h4><p>Данные для отчётов по ФОТ, продажам официантов и другим показателям ресторана приходится вручную переносить из выгрузок в таблицы. Это занимает время и создаёт риск ошибок.</p></section>
+        <section aria-labelledby="case-2-solution"><h4 id="case-2-solution">Решение</h4><p>Концепция автоматизации, которая обрабатывает выгрузки из R-Keeper, 1С:ЗУП и MOZG и переносит нужные данные в таблицы для руководства. Речь об обработке файлов выгрузок, а не о прямом подключении к системам.</p></section>
+        <section aria-labelledby="case-2-effect"><h4 id="case-2-effect">Ожидаемый эффект</h4><p>Целевой ориентир — экономить около 30 минут на заполнении отчётности и уменьшить количество ошибок при переносе данных.</p><p class="concept-note">Эффект пока не проверен. Это целевой ориентир, а не достигнутый результат.</p></section>
+      </div>
+      <footer class="concept-stack"><p>Планируемые инструменты</p><ul aria-label="Планируемые инструменты"><li>n8n</li><li>R-Keeper</li><li>1С:ЗУП</li><li>MOZG</li><li>Google Таблицы</li></ul></footer>
     </article>
-    <article class="planned-project" aria-labelledby="planned-case-3">
-      <span class="status">Запланировано</span>
-      <h3 id="planned-case-3">Кейс 03</h3>
-      <p>Описание, результат и скриншоты добавлю после сборки и проверки сценария</p>
+    <article class="concept-case" id="case-3" aria-labelledby="case-3-title">
+      <header class="concept-heading"><span class="status">Концепция учебного кейса</span><h3 id="case-3-title">Синхронизация меню R-Keeper с таблицей предзаказов</h3></header>
+      <div class="concept-screens" aria-label="Места для будущих скриншотов">
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Позиции и цены в меню</figcaption></figure>
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Сценарий синхронизации</figcaption></figure>
+        <figure class="concept-screen"><div class="screen-placeholder"><span class="image-symbol" aria-hidden="true"></span><span>Место для будущего скриншота</span></div><figcaption>Обновлённая таблица предзаказа</figcaption></figure>
+      </div>
+      <div class="concept-description">
+        <section aria-labelledby="case-3-problem"><h4 id="case-3-problem">Проблема</h4><p>Когда в меню меняются цены или появляются новые позиции, таблица для расчёта банкетных предзаказов может содержать устаревшие данные. Это создаёт риск ошибок в смете для гостя.</p></section>
+        <section aria-labelledby="case-3-solution"><h4 id="case-3-solution">Решение</h4><p>Концепция автоматического переноса изменений меню и цен из R-Keeper в таблицу, по которой менеджер готовит предзаказ и смету.</p></section>
+        <section aria-labelledby="case-3-effect"><h4 id="case-3-effect">Ожидаемый эффект</h4><p>Меньше ручного обновления и ниже риск рассчитать смету по устаревшим ценам.</p><p class="concept-note">Сценарий ещё не собран, способ подключения предстоит проверить. Эффект пока не подтверждён.</p></section>
+      </div>
+      <footer class="concept-stack"><p>Планируемые инструменты</p><ul aria-label="Планируемые инструменты"><li>R-Keeper</li><li>n8n</li><li>Google Таблицы</li></ul></footer>
     </article>
-  </div>
-</section>
-<section class="case-detail section wrap" id="case-detail" aria-labelledby="case-title">
-  <div class="case-heading"><div><p class="eyebrow">Будущий кейс 01 / Подробный разбор</p><h2 id="case-title">Что будет внутри.</h2></div><p class="section-intro">Это структура будущего материала. Поля заполнятся после практической работы.</p></div>
-  <div class="case-layout">
-    <aside class="case-summary"><span class="status">В разработке</span><h3>От контекста <br>до доказательств.</h3><p>Покажу не только итог, но и ход работы: какую задачу решал, как устроен сценарий и что удалось проверить.</p><dl><div><dt>Формат</dt><dd>Учебная практика</dd></div><div><dt>Этап</dt><dd>Подготовка кейса</dd></div><div><dt>Инструменты кейса</dt><dd>[Будут указаны]</dd></div></dl></aside>
-    <div class="case-sections">
-      <section class="case-row" aria-labelledby="context-title"><h3 id="context-title">Контекст и задача</h3><div><p class="field-placeholder">[Какой процесс рассматриваю и что нужно упростить]</p><p class="field-hint">Здесь появятся исходные условия, участники процесса и цель работы.</p></div></section>
-      <section class="case-row" aria-labelledby="problem-title"><h3 id="problem-title">Проблема</h3><div><p class="field-placeholder">[Где возникает ручная работа или сложность]</p><p class="field-hint">Опишу конкретную трудность и то, почему она требует внимания.</p></div></section>
-      <section class="case-row" aria-labelledby="solution-title"><h3 id="solution-title">Решение</h3><div><p class="field-placeholder">[Логика сценария, его шаги и ограничения]</p><p class="field-hint">Добавлю описание после сборки. Готовое решение пока не представлено.</p></div></section>
-      <section class="case-row" aria-labelledby="result-title"><h3 id="result-title">Результат</h3><div><p class="field-placeholder">[Что показала проверка сценария]</p><p class="field-hint">Только подтверждённые наблюдения. Результатов и измерений пока нет.</p></div></section>
-      <section class="evidence" aria-labelledby="evidence-title"><div class="evidence-heading"><h3 id="evidence-title">Доказательства</h3><span class="quiet-label">После проверки</span></div><div class="evidence-placeholder"><span class="image-symbol" aria-hidden="true"></span><h4>Здесь появится работающий сценарий</h4><p>[Скриншоты, схема или демонстрация]</p></div><p class="field-hint">Материалы добавлю после сборки и проверки, без персональных и конфиденциальных данных.</p></section>
-      <section class="case-row tools-row" aria-labelledby="case-tools-title"><h3 id="case-tools-title">Инструменты</h3><div><p class="field-placeholder">[Что действительно использовано в кейсе]</p><p class="field-hint">Перечень будет относиться к этому сценарию, а не ко всем изучаемым инструментам.</p></div></section>
-    </div>
   </div>
 </section>
 <section class="about section wrap" id="about" aria-labelledby="about-title">
